@@ -1,0 +1,45 @@
+:root { --bg:#fff7ed; --card:#fff; --accent:#ea580c; --ink:#1c1917; --muted:#78716c; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+
+/* Mobile-first: app mengisi seluruh layar. */
+#app { display:flex; flex-direction:column; height:100dvh; background:var(--bg); }
+
+/* Desktop: kunci ukuran seperti ponsel, di tengah layar. */
+@media (min-width: 600px) {
+  body { background:#e7ded4; display:flex; align-items:center; justify-content:center; height:100dvh; }
+  #app { width:420px; height:90dvh; max-height:760px; border-radius:18px; overflow:hidden;
+         box-shadow:0 12px 40px rgba(0,0,0,.15); }
+}
+header { padding:14px 18px; background:var(--accent); color:#fff; }
+header h1 { margin:0; font-size:18px; }
+header p { margin:2px 0 0; font-size:12px; opacity:.9; }
+
+#pantry { padding:10px 14px; display:flex; flex-wrap:wrap; gap:8px; align-items:center;
+          background:var(--card); border-bottom:1px solid #f1e9e0; }
+#pantry span { font-size:12px; color:var(--muted); margin-right:4px; }
+.chip { border:1px solid #fed7aa; background:#fff7ed; color:var(--accent); border-radius:999px;
+        padding:5px 11px; font-size:13px; cursor:pointer; }
+.chip:hover { background:#ffedd5; }
+
+#chat-box { flex:1; overflow-y:auto; padding:16px; display:flex; flex-direction:column; gap:10px; }
+.message { max-width:80%; padding:10px 13px; border-radius:14px; font-size:14px; line-height:1.5; white-space:pre-wrap; }
+.user { align-self:flex-end; background:var(--accent); color:#fff; border-bottom-right-radius:4px; }
+.bot { align-self:flex-start; background:var(--card); border:1px solid #f1e9e0; border-bottom-left-radius:4px; }
+.bot.thinking { color:var(--muted); font-style:italic; }
+.chat-img { display:block; max-width:200px; width:100%; border-radius:10px; }
+/* rendered markdown */
+.bot p { margin:0 0 8px; }
+.bot p:last-child { margin-bottom:0; }
+.bot ul, .bot ol { margin:4px 0 8px; padding-left:20px; }
+.bot li { margin:2px 0; }
+.bot h1, .bot h2, .bot h3 { margin:6px 0 4px; font-size:15px; }
+.bot code { background:#f1e9e0; padding:1px 5px; border-radius:5px; font-size:13px; }
+.bot strong { font-weight:700; }
+
+#chat-form { display:flex; gap:8px; padding:12px 14px; background:var(--card); border-top:1px solid #f1e9e0; }
+#user-input { flex:1; padding:11px 14px; border:1px solid #e7ded4; border-radius:12px; font-size:14px; outline:none; }
+#user-input:focus { border-color:var(--accent); }
+button { background:var(--accent); color:#fff; border:0; border-radius:12px; padding:0 18px; font-size:14px; cursor:pointer; }
+button:disabled { opacity:.5; cursor:default; }
+#photo-btn { background:#fff7ed; padding:0 12px; font-size:18px; border:1px solid #fed7aa; }

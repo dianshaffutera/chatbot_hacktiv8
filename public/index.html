@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Masak Apa? Chef Darurat</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Masak Apa?</h1>
+      <p>Tulis bahan atau foto isi kulkasmu, Chef Darurat carikan resepnya.</p>
+    </header>
+
+    <div id="pantry">
+      <span>Cepat tambah:</span>
+      <!-- chip bahan diisi oleh script.js -->
+    </div>
+
+    <div id="chat-box"></div>
+
+    <form id="chat-form">
+      <input type="file" id="photo-input" accept="image/*" capture="environment" hidden />
+      <button type="button" id="photo-btn" title="Foto bahan">Foto</button>
+      <input type="text" id="user-input" placeholder="cth: telur, nasi sisa, bawang…" autocomplete="off" />
+      <button type="submit">Kirim</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
